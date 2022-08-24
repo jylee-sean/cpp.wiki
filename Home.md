@@ -12,6 +12,8 @@ Welcome to the cpp wiki!
            
     * dynamic binding : 런타임에 어떤 함수가 호출될지 결정
 
+reference: https://marmelo12.tistory.com/m/285
+
 2. Inheritance (composition 과 비교)
   - 
 
