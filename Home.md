@@ -3,14 +3,28 @@ Welcome to the cpp wiki!
 [OOP 특징]
 
 1. Polymorphism
+  - overriding : 이름은 동일하지만 내용은 다른 함수를 호출 가능한 특징
+    (virtual 함수가 선언된 클래스는 virtual table을 만들어 해당 객체 주소의 첫번재 offset에 위치시킴)
+   
+    static binding: 컴파일 타임에 어떤 함수가 호출될지 결정
+                    참조하는 객체의 타입보다 포인터 타입에 따라 멤버함수를 호출
+                    Parent *p = new Child() : p는 parent의 멤버함수 호출 
+           
+    dynamic binding : 런타임에 어떤 함수가 호출될지 결정
 
-2. Inheritance
+2. Inheritance (composition 과 비교)
+  - 
 
 3. Abstraction
 
 4. Encaptulation
+   데이터 보호 목적
+   - private으로 변수 선언하여 외부로부터 데이터 hiding 하고,
+     getter/setter 메소드 통해 간접 접근 (setter: 데이터 할당 전 유효성 검사 가능/ getter만 구현할 시 read-only)
 
 5. RTTI
+  - 상위(부모) 클래스로 casting 가능하다는 기능을 이용하여 (dynamic cast),
+    
 
 ***
 
