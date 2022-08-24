@@ -6,13 +6,11 @@ Welcome to the cpp wiki!
   - overriding : 이름은 동일하지만 내용은 다른 함수를 호출 가능한 특징
     (virtual 함수가 선언된 클래스는 virtual table을 만들어 해당 객체 주소의 첫번재 offset에 위치시킴)
    
-     * static binding
-* 컴파일 타임에 어떤 함수가 호출될지 결정
+     * static binding: 컴파일 타임에 어떤 함수가 호출될지 결정
 * 참조하는 객체의 타입보다 포인터 타입에 따라 멤버함수를 호출
 > Parent *p = new Child() : p는 parent의 멤버함수 호출 
            
-    * dynamic binding 
-> 런타임에 어떤 함수가 호출될지 결정
+    * dynamic binding : 런타임에 어떤 함수가 호출될지 결정
 
 2. Inheritance (composition 과 비교)
   - 
