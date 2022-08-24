@@ -20,7 +20,7 @@ Welcome to the cpp wiki!
 3. Abstraction
 
 4. Encaptulation
-   데이터 보호 목적
+   - 데이터, 인터페이스, 클래스 등 구현 가능한 모든 것에 대한 은닉 (가변성에 대한 은닉) 
    - private으로 변수 선언하여 외부로부터 데이터 hiding 하고,
      getter/setter 메소드 통해 간접 접근 (setter: 데이터 할당 전 유효성 검사 가능/ getter만 구현할 시 read-only)
 
