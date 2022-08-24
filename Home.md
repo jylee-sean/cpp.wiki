@@ -8,11 +8,11 @@ Welcome to the cpp wiki!
    
      * static binding: 컴파일 타임에 어떤 함수가 호출될지 결정
           * 참조하는 객체의 타입보다 포인터 타입에 따라 멤버함수를 호출
-> Parent *p = new Child() : p는 parent의 멤버함수 호출 
+            > Parent *p = new Child() : p는 parent의 멤버함수 호출 
            
-    * dynamic binding : 런타임에 어떤 함수가 호출될지 결정
+     * dynamic binding : 런타임에 어떤 함수가 호출될지 결정
 
-reference: https://marmelo12.tistory.com/m/285
+  - reference: https://marmelo12.tistory.com/m/285
 
 2. Inheritance (composition 과 비교)
   - 
